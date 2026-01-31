@@ -41,12 +41,19 @@
 .bulletin-board {
   background-color: var(--board-bg);
   width: 90%;
-  max-width: 1000px;
+  max-width: 1200px;
   min-height: 500px;
   border-radius: 10px;
   padding: 40px;
   box-shadow: var(--shadow-soft);
   position: relative;
+  
+  /* Grid layout for sticky notes */
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  justify-items: center;
+  align-items: start;
 }
 
 .placeholder {
@@ -54,4 +61,36 @@
   color: var(--text-secondary);
   font-size: 1.2rem;
   padding-top: 100px;
+  grid-column: 1 / -1; /* Spans all columns */
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .App {
+    padding: 20px 10px;
+  }
+  
+  .header h1 {
+    font-size: 2rem;
+  }
+  
+  .subtitle {
+    font-size: 1rem;
+  }
+  
+  .bulletin-board {
+    padding: 20px;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header h1 {
+    font-size: 1.5rem;
+  }
+  
+  .bulletin-board {
+    padding: 15px;
+    gap: 15px;
+  }
 }
