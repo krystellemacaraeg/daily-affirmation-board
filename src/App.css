@@ -31,11 +31,20 @@
 .header h1 {
   font-size: 2.5rem;
   margin-bottom: 10px;
+  font-weight: 600;
 }
 
 .subtitle {
   font-size: 1.1rem;
   color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.date-display {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  opacity: 0.8;
 }
 
 .bulletin-board {
@@ -92,5 +101,21 @@
   .bulletin-board {
     padding: 15px;
     gap: 15px;
+  }
+}
+
+.footer {
+  margin-top: 40px;
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  opacity: 0.7;
+}
+
+/* Mobile adjustments for footer */
+@media (max-width: 480px) {
+  .footer {
+    margin-top: 20px;
+    font-size: 0.75rem;
   }
 }
