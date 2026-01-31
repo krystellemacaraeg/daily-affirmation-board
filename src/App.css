@@ -1,4 +1,57 @@
+/* CSS Variables for easy color management */
+:root {
+  --board-bg: #E6D3A3;
+
+  --note-yellow: #FFF7AE;
+  --note-green: #E6F4EA;
+  --note-pink: #FFE4E6;
+  --note-purple: #EDE9FE;
+
+  --text-primary: #1F2937;
+  --text-secondary: #6B7280;
+
+  --shadow-soft: 0 4px 8px rgba(0, 0, 0, 0.08);
+}
+
 .App {
+  min-height: 100vh;
+  background: #F5F1E8;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.header {
   text-align: center;
-  padding: 20px;
+  margin-bottom: 40px;
+  color: var(--text-primary);
+}
+
+.header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+}
+
+.bulletin-board {
+  background-color: var(--board-bg);
+  width: 90%;
+  max-width: 1000px;
+  min-height: 500px;
+  border-radius: 10px;
+  padding: 40px;
+  box-shadow: var(--shadow-soft);
+  position: relative;
+}
+
+.placeholder {
+  text-align: center;
+  color: var(--text-secondary);
+  font-size: 1.2rem;
+  padding-top: 100px;
 }
