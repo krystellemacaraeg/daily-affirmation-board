@@ -1,0 +1,25 @@
+.sticky-note {
+  width: 200px;
+  height: 200px;
+  padding: 20px;
+  border-radius: 3px;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(-2deg);
+  transition: transform 0.2s ease;
+}
+
+.sticky-note:hover {
+  transform: rotate(0deg) scale(1.05);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.affirmation-text {
+  color: var(--text-primary);
+  font-size: 1rem;
+  line-height: 1.5;
+  text-align: center;
+  word-wrap: break-word;
+}
